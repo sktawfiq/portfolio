@@ -144,3 +144,23 @@
   color: #38bdf8;
   margin-bottom: 0;
 }
+
+.contact-section p {
+  max-width: 700px;
+  color: #cbd5e1;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.contact-section .btn-primary {
+  display: inline-block;
+  margin-top: 12px;
+}
+
+.site-footer {
+  text-align: center;
+  padding: 28px 12%;
+  border-top: 1px solid #334155;
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
