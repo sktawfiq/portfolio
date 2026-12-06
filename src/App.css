@@ -27,3 +27,72 @@
 .site-header nav a:hover {
   color: #38bdf8;
 }
+
+.hero {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 80px 12%;
+  max-width: 1100px;
+}
+
+.hero-intro {
+  color: #38bdf8;
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+}
+
+.hero h1 {
+  font-size: clamp(3rem, 8vw, 5.5rem);
+  margin: 0;
+  letter-spacing: -2px;
+}
+
+.hero h2 {
+  color: #94a3b8;
+  font-size: clamp(1.4rem, 4vw, 2.3rem);
+  margin: 16px 0;
+}
+
+.hero-description {
+  color: #cbd5e1;
+  max-width: 600px;
+  line-height: 1.8;
+  font-size: 1.05rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.btn-primary,
+.btn-secondary {
+  padding: 13px 22px;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: 0.2s ease;
+}
+
+.btn-primary {
+  background: #38bdf8;
+  color: #0f172a;
+}
+
+.btn-primary:hover {
+  background: #7dd3fc;
+}
+
+.btn-secondary {
+  border: 1px solid #475569;
+  color: #f8fafc;
+}
+
+.btn-secondary:hover {
+  border-color: #38bdf8;
+  color: #38bdf8;
+}
