@@ -248,3 +248,32 @@
 .project-link:hover {
   color: #7dd3fc;
 }
+
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.social-links a {
+  color: #38bdf8;
+  font-weight: bold;
+  transition: color 0.2s ease;
+}
+
+.social-links a:hover {
+  color: #7dd3fc;
+}
+
+.resume-link {
+  display: inline-block;
+  margin-top: 24px;
+  margin-left: 16px;
+  color: #cbd5e1;
+  font-weight: bold;
+}
+
+.resume-link:hover {
+  color: #38bdf8;
+}

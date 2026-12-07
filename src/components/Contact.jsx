@@ -1,3 +1,5 @@
+import SocialLinks from "./SocialLinks.jsx"
+
 function Contact() {
   return (
     <section id="contact" className="section contact-section">
@@ -15,9 +17,18 @@ function Contact() {
 
       <a
         className="btn-primary"
-        href="mailto:sktawfiqhasib@gmail.com"
+        href="mailto:YOUR_EMAIL@example.com"
       >
         Email Me
+      </a>
+
+      <SocialLinks />
+
+      <a
+        className="resume-link"
+        href="mailto:YOUR_EMAIL@example.com?subject=Resume%20Request"
+      >
+        Request My Resume
       </a>
     </section>
   )
