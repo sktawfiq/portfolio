@@ -17,7 +17,7 @@ function Contact() {
 
       <a
         className="btn-primary"
-        href="mailto:YOUR_EMAIL@example.com"
+        href="mailto:sktawfiqhasib@gmail.com"
       >
         Email Me
       </a>
@@ -26,7 +26,7 @@ function Contact() {
 
       <a
         className="resume-link"
-        href="mailto:YOUR_EMAIL@example.com?subject=Resume%20Request"
+        href="mailto:sktawfiqhasib@gmail.com?subject=Resume%20Request"
       >
         Request My Resume
       </a>
