@@ -1,16 +1,152 @@
-# React + Vite
+# SK Tawfiq — Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive personal portfolio built with React to showcase my skills, projects, and journey as a frontend developer.
 
-Currently, two official plugins are available:
+🔗 **Live Portfolio:** _Coming soon_
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## About
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+I'm a Computer Science graduate from Bangladesh pursuing a career in frontend and web development.
 
-## Expanding the ESLint configuration
+I enjoy building responsive, accessible, and user-friendly web experiences while continuously improving my skills through practical projects.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+This portfolio brings together my introduction, technical skills, selected projects, and professional contact information.
+
+## Features
+
+- Responsive layout for desktop, tablet, and mobile
+- Component-based architecture using React
+- Data-driven project cards
+- Data-driven social profile links
+- Dedicated About, Skills, Projects, and Contact sections
+- Resume request via email
+- Keyboard navigation and visible focus indicators
+- Skip-to-main-content accessibility link
+- Reduced-motion preference support
+- Responsive project grid
+- Semantic HTML structure
+
+## Technologies
+
+- React
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- ESLint
+- Git and GitHub
+
+## Project Structure
+
+```text
+Portfolio/
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── About.jsx
+│   │   ├── Contact.jsx
+│   │   ├── Footer.jsx
+│   │   ├── Header.jsx
+│   │   ├── Hero.jsx
+│   │   ├── ProjectCard.jsx
+│   │   ├── Projects.jsx
+│   │   ├── Skills.jsx
+│   │   └── SocialLinks.jsx
+│   ├── data/
+│   │   ├── projects.js
+│   │   ├── skills.js
+│   │   └── socialLinks.js
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── README.md
+```
+
+## Run Locally
+
+### Requirements
+
+- Node.js
+- npm
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+Navigate into the project:
+
+```bash
+cd Portfolio
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Create a production build:
+
+```bash
+npm run build
+```
+
+Run ESLint:
+
+```bash
+npm run lint
+```
+
+## Selected Projects
+
+| Project                   | Description                                     | Demo                                                  |
+| ------------------------- | ----------------------------------------------- | ----------------------------------------------------- |
+| Professional Profile Card | Responsive profile card built with HTML and CSS | Coming soon                                           |
+| Landing Page              | Responsive landing page                         | [Live Demo](https://sktawfiq.github.io/landing-page/) |
+| Company Website Clone     | Website recreation project                      | Coming soon                                           |
+| Todo App                  | JavaScript task manager with Local Storage      | [Live Demo](https://sktawfiq.github.io/todo-app/)     |
+| Movie Search App          | Movie search application using the OMDb API     | Demo pending                                          |
+
+## Accessibility
+
+The portfolio includes:
+
+- Semantic page landmarks
+- Skip navigation link
+- Keyboard-visible focus styles
+- Responsive navigation
+- Reduced-motion support
+- Descriptive link labels
+
+## Future Improvements
+
+- Deploy the portfolio
+- Add project screenshots
+- Add verified project repository links
+- Expand professional social profiles
+- Continue improving accessibility and performance
+
+## Author
+
+**SK Tawfiq**
+
+- GitHub: [@sktawfiq](https://github.com/sktawfiq)
+
+---
+
+Built with React and Vite.
