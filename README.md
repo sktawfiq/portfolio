@@ -30,15 +30,15 @@ This portfolio brings together my introduction, technical skills, selected proje
 
 - Responsive layout for desktop, tablet, and mobile
 - Component-based architecture using React
-- Data-driven project cards
-- Data-driven social profile links
-- Dedicated About, Skills, Projects, and Contact sections
-- Resume request via email
-- Keyboard navigation and visible focus indicators
-- Skip-to-main-content accessibility link
+- Reusable project card component
+- Data-driven project cards and social profile links
+- About, Skills, Projects, and Contact sections
+- Email-based resume request
+- Skip-to-main-content link
+- Keyboard-visible focus indicators
 - Reduced-motion preference support
 - Responsive project grid
-- Semantic HTML structure
+- Semantic HTML landmarks
 
 ## Technologies
 
@@ -47,14 +47,29 @@ This portfolio brings together my introduction, technical skills, selected proje
 - HTML5
 - CSS3
 - Vite
+
+## Development Tools
+
+- npm
 - ESLint
-- Git and GitHub
+- Git
+- GitHub
+- GitHub Actions
+- GitHub Pages
 
 ## Project Structure
 
 ```text
 Portfolio/
+├── .github/
+│   └── workflows/
+│       └── deploy.yml
 ├── public/
+│   ├── favicon.svg
+│   └── icons.svg
+├── screenshots/
+│   ├── portfolio-desktop.png
+│   └── portfolio-full-page.png
 ├── src/
 │   ├── components/
 │   │   ├── About.jsx
@@ -70,13 +85,17 @@ Portfolio/
 │   │   ├── projects.js
 │   │   ├── skills.js
 │   │   └── socialLinks.js
-│   ├── App.jsx
 │   ├── App.css
+│   ├── App.jsx
 │   ├── index.css
 │   └── main.jsx
+├── .gitignore
+├── eslint.config.js
 ├── index.html
+├── package-lock.json
 ├── package.json
-└── README.md
+├── README.md
+└── vite.config.js
 ```
 
 ## Run Locally
@@ -91,13 +110,13 @@ Portfolio/
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/sktawfiq/portfolio.git
 ```
 
 Navigate into the project:
 
 ```bash
-cd Portfolio
+cd portfolio
 ```
 
 Install dependencies:
@@ -126,13 +145,24 @@ npm run lint
 
 ## Selected Projects
 
-| Project                   | Description                                     | Demo                                                  |
-| ------------------------- | ----------------------------------------------- | ----------------------------------------------------- |
-| Professional Profile Card | Responsive profile card built with HTML and CSS | Coming soon                                           |
-| Landing Page              | Responsive landing page                         | [Live Demo](https://sktawfiq.github.io/landing-page/) |
-| Company Website Clone     | Website recreation project                      | Coming soon                                           |
-| Todo App                  | JavaScript task manager with Local Storage      | [Live Demo](https://sktawfiq.github.io/todo-app/)     |
-| Movie Search App          | Movie search application using the OMDb API     | Demo pending                                          |
+| Project                   | Description                                     | Demo                                                           |
+| ------------------------- | ----------------------------------------------- | -------------------------------------------------------------- |
+| Professional Profile Card | Responsive profile card built with HTML and CSS | Not deployed                                                   |
+| Landing Page              | Responsive landing page                         | [Live Demo](https://sktawfiq.github.io/landing-page/)          |
+| Company Website Clone     | Responsive website recreation                   | [Live Demo](https://sktawfiq.github.io/company-website-clone/) |
+| Todo App                  | JavaScript task manager with Local Storage      | [Live Demo](https://sktawfiq.github.io/todo-app/)              |
+| Movie Search App          | Movie search application using the OMDb API     | Deployment pending                                             |
+
+## What I Practiced
+
+- Building reusable React components
+- Passing data through props
+- Rendering data-driven UI with array mapping
+- Organizing project data separately from presentation
+- Responsive layout using CSS Flexbox and Grid
+- Semantic HTML and keyboard accessibility
+- Production builds with Vite
+- Automated deployment using GitHub Actions and GitHub Pages
 
 ## Accessibility
 
@@ -141,17 +171,15 @@ The portfolio includes:
 - Semantic page landmarks
 - Skip navigation link
 - Keyboard-visible focus styles
-- Responsive navigation
+- Responsive navigation layout
 - Reduced-motion support
 - Descriptive link labels
 
 ## Future Improvements
 
-- Deploy the portfolio
-- Add project screenshots
-- Add verified project repository links
-- Expand professional social profiles
-- Continue improving accessibility and performance
+- Add individual project screenshots and verified source repository links
+- Add LinkedIn when my professional profile is established
+- Continue refining accessibility, SEO, and performance
 
 ## Author
 

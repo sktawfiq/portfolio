@@ -22,7 +22,8 @@ const projects = [
     description:
       "A website recreation project focused on translating a reference design into a structured HTML and CSS implementation.",
     technologies: ["HTML5", "CSS3", "Responsive Design"],
-    status: "Completed",
+    status: "Live",
+    liveUrl: "https://sktawfiq.github.io/company-website-clone/",
   },
   {
     id: 4,
