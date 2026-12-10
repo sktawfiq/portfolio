@@ -2,7 +2,9 @@
 
 A responsive personal portfolio built with React to showcase my skills, projects, and journey as a frontend developer.
 
-🔗 **Live Portfolio:** _Coming soon_
+🔗 **Live Portfolio:** https://sktawfiq.github.io/portfolio/
+
+📦 **GitHub Repository:** https://github.com/sktawfiq/portfolio
 
 ---
 
@@ -13,6 +15,16 @@ I'm a Computer Science graduate from Bangladesh pursuing a career in frontend an
 I enjoy building responsive, accessible, and user-friendly web experiences while continuously improving my skills through practical projects.
 
 This portfolio brings together my introduction, technical skills, selected projects, and professional contact information.
+
+## Preview
+
+![Portfolio desktop preview](screenshots/portfolio-desktop.png)
+
+[View the full-page screenshot](screenshots/portfolio-full-page.png)
+
+**Live Website:** [sktawfiq.github.io/portfolio](https://sktawfiq.github.io/portfolio/)
+
+**Repository:** [github.com/sktawfiq/portfolio](https://github.com/sktawfiq/portfolio)
 
 ## Features
 
